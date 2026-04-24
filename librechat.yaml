@@ -1,0 +1,27 @@
+version: 1.3.5
+cache: true
+
+interface:
+  parameters: false
+  presets: false
+
+endpoints:
+  custom:
+    # =========================
+    # DeepSeek
+    # =========================
+    - name: "DeepSeek"
+      apiKey: "${DEEPSEEK_API_KEY}"
+      baseURL: "https://api.deepseek.com"
+      models:
+        default:
+          - "deepseek-chat"
+          - "deepseek-reasoner"
+          - "deepseek-v4-pro"
+        fetch: false
+      titleConvo: true
+      titleModel: "deepseek-chat"
+      summarize: false
+      modelDisplayLabel: "DeepSeek"
+      dropParams:
+        - "stop"
